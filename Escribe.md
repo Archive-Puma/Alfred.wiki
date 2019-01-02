@@ -1,6 +1,3 @@
-# Escribe
-
-
 La instrucción **Escribe** permite mostrar mensajes por pantalla.
 
 #### Formato
