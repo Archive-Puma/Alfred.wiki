@@ -33,3 +33,7 @@ Escribe Espero que se lo esté pasando bien.
 
 > Espero que se lo esté pasando bien.
 
+
+#### Bugs
+
+De momento no hay ningún bug conocido.

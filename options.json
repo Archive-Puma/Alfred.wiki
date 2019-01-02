@@ -7,7 +7,9 @@
   "rules": {
     "exclude": [],
     "order": [
-      "commands/escribe.md"
+      "Home.md",
+      "commands/Escribe.md",
+      "commands/AdiosAlfred.md"
     ]
   },
   "separator": ":-",
