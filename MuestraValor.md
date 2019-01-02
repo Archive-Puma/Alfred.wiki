@@ -15,7 +15,9 @@ El nombre de la variable no distingue entre mayúsculas y minúsculas.
 El contenido de la variable se muestra según el tipo de ésta:
 
 - *Numero*: Se muestran sin niguna modificación.
-- *Caracter*/*Texto*: Se muestra sin estar entrecomillado.
+- *Caracter*: Se muestra sin estar entrecomillado.
+- *Texto*: Se muestra sin estar entrecomillado.
+- *Booleano*: Se muestra `True` o `False` según su valor.
 - *Lista*: Se muestra con todos sus elementos entrecomillados, independientemente del tipo.
 
 #### Modo por voz
