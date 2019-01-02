@@ -7,9 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Escribe.md",
-      "AdiosAlfred.md"
+      "Home.md"
     ]
   },
   "separator": ":-",

@@ -12,7 +12,7 @@ El nombre de la variable puede contener cualquier tipo de caracter.
 
 El nombre de la variable no distingue entre mayúsculas y minúsculas.
 
-El nombre de la variable se termina de definir una vez encontrada la palabra *como*, por lo que todo lo qu haya después de esta será parte de su valor.
+El nombre de la variable se termina de definir una vez encontrada la palabra *como*, por lo que todo lo que haya después de ésta será parte de su valor.
 
 El tipo de la variable puede ser:
 
@@ -32,6 +32,8 @@ En el `modo por voz`, esta instrucción se realiza en dos iteraciones:
 - Definir el valor de la variable.
 
 La instrucción es invocada a partir del comando **Define la variable**.
+
+Todas las variables definidas en este modo son consideradas como Texto.
 
 #### Ejemplos
 
@@ -62,7 +64,29 @@ Define la variable X
 Si ponemos dos espacios entre *define* y *como*, Alfred declarará una variable sin nombre.
 
 ```alf
-define  como "Un bug"
+Define  como "Un bug"
 ```
 
-En el `modo por voz` no se pueden definir variables sin nombre.
+Este bug no se encuentra en el `modo por voz`.
+
+---
+
+No se pueden definir *Listas* dentro de otras listas:
+
+```alf
+Define una excepción como [1,2,[3]]
+```
+
+---
+
+Tampoco se pueden definir textos entrecomillados dentro de otros:
+
+```alf
+Define otra excepción como "Esto genera un "pequeño" error".
+```
+La forma de evitar este *bug* es usando diferente entrecomillado:
+
+```alf
+Define la solución como "Esto ya no da 'pequeños' errores"
+```
+
