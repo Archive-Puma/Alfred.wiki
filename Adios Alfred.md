@@ -1,4 +1,4 @@
-La instrucción **Adiós Alfred** deteniene el programa y sale con un código exitoso
+La instrucción **Adiós Alfred** deteniene el programa y sale con un código exitoso.
 
 #### Formato
 
@@ -10,6 +10,9 @@ Adiós Alfred
 
 Sólo el código de salida de éxito (0) está actualmente disponible.
 
+#### Modo por voz
+
+En el `modo por voz` no cambia el funcionamiento de esta instrucción.
 
 #### Ejemplos
 

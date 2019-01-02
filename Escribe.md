@@ -12,6 +12,9 @@ No se parsearán caracteres especiales como `\b`, `\n`, `\t` o comillas.
 
 Después de la ejecución del comando, una nueva línea será añadida.
 
+#### Modo por voz
+
+En el `modo por voz`, esta instrucción deja de ser **Escribe** y pasa a llamarse **Di**.
 
 #### Ejemplos
 
@@ -33,6 +36,11 @@ Escribe Espero que se lo esté pasando bien.
 
 > Espero que se lo esté pasando bien.
 
+**Modo por voz**
+```alf
+Di Alfred sabe escuchar
+```
+> Alfred sabe escuchar
 
 #### Bugs
 
