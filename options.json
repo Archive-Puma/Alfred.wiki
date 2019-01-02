@@ -8,8 +8,8 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "commands/Escribe.md",
-      "commands/AdiosAlfred.md"
+      "commands:Escribe.md",
+      "commands:AdiosAlfred.md"
     ]
   },
   "separator": ":-",
