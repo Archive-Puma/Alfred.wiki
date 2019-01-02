@@ -2,13 +2,14 @@
 * Commands
   * es-ES
     * [Alfred](./Alfred)
-    * [Define](./Define)
+    * [Define](./DefineVariable)
+    * [Define el momento](./DefineMomento)
     * [Escribe](./Escribe)
     * [Muestra](./Muestra)
     * [Muestra el valor de](./MuestraValor)
     * [Adios Alfred](./AdiosAlfred)
   * es-ES (Voice)
-    * [Define](./Define)
+    * [Define la variable](./DefineVariable)
     * [Di](./Escribe)
     * [Muestra el valor de](./MuestraValor)
     * [Adios Alfred](./AdiosAlfred)
