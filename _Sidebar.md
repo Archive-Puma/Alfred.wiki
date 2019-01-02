@@ -1,4 +1,4 @@
-* [Home](./Home.md)
+* [Home](./Home)
 * Commands
   * es-ES
     * [Alfred](./Alfred)
