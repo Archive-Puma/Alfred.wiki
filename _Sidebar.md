@@ -7,6 +7,9 @@
     * [Escribe](./Escribe)
     * [Muestra](./Muestra)
     * [Muestra el valor de](./MuestraValor)
+      * Operaciones Matemáticas
+        * [Súmale](./Sumale)
+        * [Réstale](./Restale)
     * [Adios Alfred](./AdiosAlfred)
   * es-ES (Voice)
     * [Define la variable](./DefineVariable)
