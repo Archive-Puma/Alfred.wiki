@@ -10,6 +10,7 @@
       * Operaciones Matemáticas
         * [Súmale](./Sumale)
         * [Réstale](./Restale)
+        * [Multiplica por](./Multiplica)
     * [Adios Alfred](./AdiosAlfred)
   * es-ES (Voice)
     * [Define la variable](./DefineVariable)
